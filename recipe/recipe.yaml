@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.0.38"
+  version: "0.0.39"
 
 package:
   name: invocation-tree
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/i/invocation-tree/invocation_tree-${{ version }}.tar.gz
-  sha256: 59d878b3adf3dc1dd913eb3c394c2eadabe47a65f5915fd61dbee9e8ea347c21
+  sha256: 0ceda5f1bb3fad3e8aed79c454f2556335bb8b0cc7ca6ae1552d16a4e5fcc34b
 
 build:
   number: 0
@@ -41,7 +41,7 @@ about:
   license_file: LICENSE.txt
   homepage: https://github.com/bterwijn/invocation_tree
   repository: https://github.com/bterwijn/invocation_tree
-  
+
 extra:
   recipe-maintainers:
     - bterwijn
